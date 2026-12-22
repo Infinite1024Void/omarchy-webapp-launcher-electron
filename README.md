@@ -1,11 +1,8 @@
 # omarchy-webapp-launcher-electron
-`omarchy-webapp-launcher-electron` is a Electron-based tool that replaces `omarchy-webapp-launcher` if you don't have a Chromium-based browser. It is licensed under the [MIT license](./LICENSE).
+`omarchy-webapp-launcher-electron` is a Electron-based tool that replaces `omarchy-launch-webapp` for Firefox users. It is licensed under the [MIT license](./LICENSE).
 
 # Install
 To install, you must download the precompiled x86-64 build from the [Releases tab](https://github.com/Infinite1024Void/omarchy-webapp-launcher-electron/releases) or, build it yourself, e.g. if you have a ARM-based chip. This will show you how to do both.
-
-> [!NOTE]
-> I am working on a installer script that will soon deprecate these methods (they will still work, but the installer script will replace them.)
 
 ## Getting the binary from releases
 Requirements: FUSE
